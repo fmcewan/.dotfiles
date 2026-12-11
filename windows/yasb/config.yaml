@@ -71,7 +71,7 @@ widgets:
   clock:
     type: yasb.clock.ClockWidget
     options:
-      label: '{%#I:%M:%S %p â€¢ %m/%d}<span>{alarm}</span>'
+      label: '{%#I:%M:%S %p • %m/%d}<span>{alarm}</span>'
       label_alt: '{%a, %d %b %H:%M}'
       timezones: []
       calendar:
