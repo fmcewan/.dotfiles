@@ -11,3 +11,7 @@ output_path = '/home/frase/.config/nvim/colors/matugen.lua'
 [templates.komorebi-bar]
 input_path = '/home/frase/.dotfiles/windows/matugen/templates/komorebi.bar.json'
 output_path = '/mnt/c/Users/frase/komorebi.bar.json'
+
+[templates.yasb]
+input_path = '/home/frase/.dotfiles/windows/matugen/templates/yasb-styles.css'
+output_path = '/mnt/c/Users/frase/.config/yasb/styles.css'
