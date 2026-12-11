@@ -35,7 +35,7 @@
     --yasb-accent-fg: {{colors.on_primary.default.hex}};
     --icons-font: "Segoe Fluent Icons";
     --icons-font-fallback: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
-    --system-font: "Segoe UI Variable", "Segoe UI";
+    --system-font: "JetBrainsMono Nerd Font", "JetBrainsMono NF", "Segoe UI";
 }
 
 /* Global Defaults */

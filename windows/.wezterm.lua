@@ -18,5 +18,8 @@ config.keys = {
 local ok, colors = pcall(dofile, wezterm.home_dir .. '/.wezterm-colors.lua')
 if ok then config.colors = colors end
 
+config.font = wezterm.font_with_fallback({ 'JetBrainsMono Nerd Font', 'JetBrainsMono NF', 'JetBrainsMono NFP' })
+config.font_size = 12.5
+
 return config
 

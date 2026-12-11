@@ -26,12 +26,12 @@ bars:
       windows_app_bar: true
     dimensions:
       width: 100%
-      height: 34
+      height: 30
     padding:
-      top: 7
-      left: 7
+      top: 0
+      left: 0
       bottom: 0
-      right: 7
+      right: 0
     widgets:
       left:
       - home
@@ -45,7 +45,6 @@ bars:
       - systray
       - cpu
       - memory
-      - open_meteo
       - volume
       - notifications
       - power_menu
@@ -74,7 +73,7 @@ widgets:
   clock:
     type: yasb.clock.ClockWidget
     options:
-      label: '{%H:%M}<span>{alarm}</span>'
+      label: '{%#I:%M:%S %p • %m/%d}<span>{alarm}</span>'
       label_alt: '{%a, %d %b %H:%M}'
       timezones: []
       calendar:
