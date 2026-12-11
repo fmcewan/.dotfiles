@@ -1,0 +1,22 @@
+// DMS Include Configs
+include "dms/windowrules.kdl"
+include "dms/cursor.kdl"
+include "dms/layout.kdl"
+include "dms/binds.kdl"
+include "dms/input.kdl"
+include "dms/outputs.kdl"
+
+layout {
+    gaps 0
+    focus-ring { off; }
+    border { off; }
+}
+
+window-rule {
+    geometry-corner-radius 0
+    clip-to-geometry true
+}
+
+binds {
+    Mod+Ctrl+F { expand-column-to-available-width; }
+}

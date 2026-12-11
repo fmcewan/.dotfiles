@@ -1,6 +1,13 @@
 [config]
 
-[templates.nvim]
-input_path  = '/home/fraser/.config/matugen/templates/nvim-colors.vim'
-output_path = '/home/fraser/.config/nvim/colors/matugen.vim'
-post_hook   = 'pkill -SIGUSR1 nvim'
+[templates.zathura]
+input_path = '/home/fraser-mcewan/.config/matugen/templates/zathura'
+output_path = '/home/fraser-mcewan/.config/zathura/colors'
+
+[templates.zen-userchrome]
+input_path = '~/.config/matugen/templates/zen-userchrome.css'
+output_path = '/home/fraser-mcewan/.config/zen/02nwha9h.Default (release)/chrome/zen-userChrome.css'
+
+[templates.zen-usercontent]
+input_path = '~/.config/matugen/templates/zen-usercontent.css'
+output_path = '/home/fraser-mcewan/.config/zen/02nwha9h.Default (release)/chrome/zen-userContent.css'

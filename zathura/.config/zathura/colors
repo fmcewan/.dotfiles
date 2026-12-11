@@ -1,0 +1,22 @@
+set default-bg "#121316"
+set default-fg "#e2e2e6"
+
+set statusbar-bg "#1e2022"
+set statusbar-fg "#e2e2e6"
+
+set inputbar-bg "#1e2022"
+set inputbar-fg "#e2e2e6"
+
+set completion-bg "#1e2022"
+set completion-fg "#e2e2e6"
+set completion-highlight-bg "#a2caf7"
+set completion-highlight-fg "#003355"
+
+set highlight-color "#a2caf7"
+set highlight-active-color "#e4b8ed"
+
+# Match PDF background to DMS theme
+set recolor true
+set recolor-lightcolor "#121316"
+set recolor-darkcolor "#e2e2e6"
+set recolor-keephue true

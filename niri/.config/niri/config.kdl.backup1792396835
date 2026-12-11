@@ -1,0 +1,3 @@
+// DMS Include Configs
+include "dms/windowrules.kdl"
+include "dms/cursor.kdl"
