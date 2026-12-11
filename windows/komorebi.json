@@ -1,0 +1,63 @@
+{
+    "$schema":  "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.json",
+    "app_specific_configuration_path":  "$Env:USERPROFILE/applications.json",
+    "window_hiding_behaviour":  "Cloak",
+    "cross_monitor_move_behaviour":  "Insert",
+    "default_workspace_padding":  0,
+    "default_container_padding":  0,
+    "border":  false,
+    "monitors":  [
+                     {
+                         "workspaces":  [
+                                            {
+                                                "name":  "1",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "2",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "3",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "4",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "5",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "6",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "7",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "8",
+                                                "layout":  "Scrolling"
+                                            },
+                                            {
+                                                "name":  "9",
+                                                "layout":  "Scrolling"
+                                            }
+                                        ]
+                     },
+                     {
+                         "workspaces":  [
+                                            {
+                                                "name":  "media",
+                                                "layout":  "Scrolling"
+                                            }
+                                        ]
+                     }
+                 ],
+    "display_index_preferences":  {
+                                      "0":  "1CR234069L",
+                                      "1":  "24380B002068"
+                                  }
+}
