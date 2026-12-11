@@ -58,3 +58,13 @@ alt + shift + oem_minus : komorebic resize-axis vertical decrease
 alt + shift + oem_plus : komorebic resize-axis vertical increase
 
 alt + z : & "C:\Program Files\Zen Browser\zen.exe"
+
+alt + ctrl + q : rundll32.exe user32.dll,LockWorkStation
+alt + oem_comma : start ms-settings:
+alt + m : taskmgr
+alt + shift + n : notepad
+alt + shift + s : explorer.exe ms-screenclip:
+alt + u : komorebic cycle-workspace next
+alt + i : komorebic cycle-workspace previous
+alt + ctrl + u : komorebic cycle-move-to-workspace next
+alt + ctrl + i : komorebic cycle-move-to-workspace previous

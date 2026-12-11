@@ -21,5 +21,7 @@ if ok then config.colors = colors end
 config.font = wezterm.font_with_fallback({ 'JetBrainsMono Nerd Font', 'JetBrainsMono NF', 'JetBrainsMono NFP' })
 config.font_size = 12.5
 
+config.window_decorations = 'RESIZE'
+
 return config
 
