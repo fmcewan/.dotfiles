@@ -1,0 +1,13 @@
+[config]
+
+[templates.wezterm]
+input_path = '/home/frase/.dotfiles/windows/matugen/templates/wezterm.lua'
+output_path = '/mnt/c/Users/frase/.wezterm-colors.lua'
+
+[templates.nvim]
+input_path = '/home/frase/.dotfiles/windows/matugen/templates/nvim.lua'
+output_path = '/home/frase/.config/nvim/colors/matugen.lua'
+
+[templates.komorebi-bar]
+input_path = '/home/frase/.dotfiles/windows/matugen/templates/komorebi.bar.json'
+output_path = '/mnt/c/Users/frase/komorebi.bar.json'

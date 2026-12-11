@@ -1,3 +1,4 @@
 .dotfiles
 DankMaterialShell/.config/DankMaterialShell/plugins/.repos/
 DankMaterialShell/.config/DankMaterialShell/plugins/.repos/
+nvim/.config/nvim/colors/matugen.lua

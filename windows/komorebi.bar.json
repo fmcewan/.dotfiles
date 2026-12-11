@@ -1,65 +1,40 @@
 {
-    "$schema":  "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.bar.json",
-    "font_family":  "JetBrains Mono",
-    "theme":  {
-                  "palette":  "Base16",
-                  "name":  "Ashes",
-                  "accent":  "Base0D"
-              },
-    "left_widgets":  [
-                         {
-                             "Komorebi":  {
-                                              "workspaces":  {
-                                                                 "enable":  true,
-                                                                 "hide_empty_workspaces":  false
-                                                             },
-                                              "layout":  {
-                                                             "enable":  true
-                                                         },
-                                              "focused_window":  {
-                                                                     "enable":  true,
-                                                                     "show_icon":  true
-                                                                 }
-                                          }
-                         }
-                     ],
-    "right_widgets":  [
-                          {
-                              "Media":  {
-                                            "enable":  false
-                                        }
-                          },
-                          {
-                              "Storage":  {
-                                              "enable":  false
-                                          }
-                          },
-                          {
-                              "Memory":  {
-                                             "enable":  false
-                                         }
-                          },
-                          {
-                              "Network":  {
-                                              "enable":  false,
-                                              "show_activity":  true,
-                                              "show_total_activity":  true
-                                          }
-                          },
-                          {
-                              "Date":  {
-                                           "enable":  true,
-                                           "format":  "DayDateMonthYear"
-                                       }
-                          },
-                          {
-                              "Time":  {
-                                           "enable":  true,
-                                           "format":  "TwentyFourHour"
-                                       }
-                          }
-                      ],
-    "monitor":  {
-                    "index":  0
-                }
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.bar.json",
+  "monitor": { "index": 0 },
+  "font_family": "JetBrains Mono",
+  "theme": {
+    "palette": "Custom",
+    "colours": [
+      "#121318",
+      "#1e1f25",
+      "#282a2f",
+      "#8f9099",
+      "#c5c6d0",
+      "#e2e2e9",
+      "#e2e2e9",
+      "#e2e2e9",
+      "#ffb4ab",
+      "#e0bbdd",
+      "#c0c6dc",
+      "#593d59",
+      "#404659",
+      "#b1c5ff",
+      "#e0bbdd",
+      "#44464f"
+    ],
+    "accent": "Base0D"
+  },
+  "left_widgets": [
+    {
+      "Komorebi": {
+        "workspaces": { "enable": true, "hide_empty_workspaces": false },
+        "layout": { "enable": true },
+        "focused_window": { "enable": true, "show_icon": true }
+      }
+    }
+  ],
+  "right_widgets": [
+    { "Date": { "enable": true, "format": "DayDateMonthYear" } },
+    { "Time": { "enable": true, "format": "TwentyFourHour" } }
+  ]
 }

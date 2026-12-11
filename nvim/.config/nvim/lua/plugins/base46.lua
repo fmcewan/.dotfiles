@@ -10,4 +10,12 @@ return {
       vim.cmd.colorscheme("dms")
     end,
   },
+  {
+    "LazyVim/LazyVim",
+    opts = function(_, opts)
+      if not has_dms then
+        opts.colorscheme = "matugen"
+      end
+    end,
+  },
 }

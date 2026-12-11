@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.bar.json",
+  "monitor": { "index": 0 },
+  "font_family": "JetBrains Mono",
+  "theme": {
+    "palette": "Custom",
+    "colours": [
+      "{{colors.surface.default.hex}}",
+      "{{colors.surface_container.default.hex}}",
+      "{{colors.surface_container_high.default.hex}}",
+      "{{colors.outline.default.hex}}",
+      "{{colors.on_surface_variant.default.hex}}",
+      "{{colors.on_surface.default.hex}}",
+      "{{colors.on_surface.default.hex}}",
+      "{{colors.on_surface.default.hex}}",
+      "{{colors.error.default.hex}}",
+      "{{colors.tertiary.default.hex}}",
+      "{{colors.secondary.default.hex}}",
+      "{{colors.tertiary_container.default.hex}}",
+      "{{colors.secondary_container.default.hex}}",
+      "{{colors.primary.default.hex}}",
+      "{{colors.tertiary.default.hex}}",
+      "{{colors.outline_variant.default.hex}}"
+    ],
+    "accent": "Base0D"
+  },
+  "left_widgets": [
+    {
+      "Komorebi": {
+        "workspaces": { "enable": true, "hide_empty_workspaces": false },
+        "layout": { "enable": true },
+        "focused_window": { "enable": true, "show_icon": true }
+      }
+    }
+  ],
+  "right_widgets": [
+    { "Date": { "enable": true, "format": "DayDateMonthYear" } },
+    { "Time": { "enable": true, "format": "TwentyFourHour" } }
+  ]
+}

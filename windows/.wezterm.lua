@@ -15,4 +15,8 @@ config.keys = {
   { key = 'l', mods = 'CTRL|ALT', action = act.ShowLauncher },
 }
 
+local ok, colors = pcall(dofile, wezterm.home_dir .. '/.wezterm-colors.lua')
+if ok then config.colors = colors end
+
 return config
+
